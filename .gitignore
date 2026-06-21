@@ -1,0 +1,13 @@
+build/
+
+.vscode/
+
+.idea/
+
+*.o
+
+*.exe
+
+*.out
+
+.DS_Store
